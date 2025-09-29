@@ -1,0 +1,1838 @@
+{
+    "addresses": [
+        {
+            "id": 27614,
+            "street": "c\/ Compositor Lehmberg Ru\u00edz, 28 (entrada tambien por Plaza San Juan De La Cruz)",
+            "city": "M\u00e1laga"
+        }
+    ],
+    "specializations": [
+        {
+            "id": 59,
+            "name": "Pod\u00f3logo",
+            "doctorsCount": 4
+        },
+        {
+            "id": 29,
+            "name": "Logopeda",
+            "doctorsCount": 4
+        },
+        {
+            "id": 23,
+            "name": "Fisioterapeuta",
+            "doctorsCount": 3
+        },
+        {
+            "id": 50,
+            "name": "Dentista",
+            "doctorsCount": 5
+        },
+        {
+            "id": 36,
+            "name": "M\u00e9dico general",
+            "doctorsCount": 1
+        },
+        {
+            "id": 47,
+            "name": "Neur\u00f3logo",
+            "doctorsCount": 1
+        },
+        {
+            "id": 17,
+            "name": "Dermat\u00f3logo",
+            "doctorsCount": 1
+        },
+        {
+            "id": 69,
+            "name": "Traumat\u00f3logo",
+            "doctorsCount": 2
+        },
+        {
+            "id": 60,
+            "name": "Psic\u00f3logo",
+            "doctorsCount": 3
+        },
+        {
+            "id": 21,
+            "name": "Enfermero",
+            "doctorsCount": 1
+        },
+        {
+            "id": 2,
+            "name": "Alerg\u00f3logo",
+            "doctorsCount": 1
+        },
+        {
+            "id": 19,
+            "name": "Endocrino",
+            "doctorsCount": 2
+        },
+        {
+            "id": 57,
+            "name": "Otorrino",
+            "doctorsCount": 1
+        },
+        {
+            "id": 63,
+            "name": "Psiquiatra",
+            "doctorsCount": 2
+        },
+        {
+            "id": 34,
+            "name": "M\u00e9dico de familia",
+            "doctorsCount": 1
+        },
+        {
+            "id": 44,
+            "name": "Neum\u00f3logo",
+            "doctorsCount": 1
+        },
+        {
+            "id": 16,
+            "name": "Cirujano tor\u00e1cico",
+            "doctorsCount": 1
+        },
+        {
+            "id": 12,
+            "name": "Cirujano general",
+            "doctorsCount": 2
+        },
+        {
+            "id": 25,
+            "name": "Ginec\u00f3logo",
+            "doctorsCount": 1
+        },
+        {
+            "id": 52,
+            "name": "Oftalm\u00f3logo",
+            "doctorsCount": 3
+        },
+        {
+            "id": 10,
+            "name": "Cardi\u00f3logo",
+            "doctorsCount": 1
+        },
+        {
+            "id": 68,
+            "name": "Terapeuta complementario",
+            "doctorsCount": 1
+        }
+    ],
+    "services": [
+        {
+            "id": 4125,
+            "name": "Primera visita Cardiolog\u00eda",
+            "doctorsCount": 1,
+            "specializationsCount": {
+                "10": 3
+            }
+        },
+        {
+            "id": 4127,
+            "name": "Primera visita Cirug\u00eda General y Ap. Digestivo",
+            "doctorsCount": 1,
+            "specializationsCount": {
+                "12": 4
+            }
+        },
+        {
+            "id": 4131,
+            "name": "Primera visita Dermatolog\u00eda",
+            "doctorsCount": 1,
+            "specializationsCount": {
+                "17": 34
+            }
+        },
+        {
+            "id": 329,
+            "name": "Primera visita Nutrici\u00f3n y Diet\u00e9tica",
+            "doctorsCount": 1,
+            "specializationsCount": {
+                "68": 3
+            }
+        },
+        {
+            "id": 330,
+            "name": "Primera visita Odontolog\u00eda",
+            "doctorsCount": 4,
+            "specializationsCount": {
+                "50": 101
+            }
+        },
+        {
+            "id": 4986,
+            "name": "Primera Visita Ortodoncia",
+            "doctorsCount": 1,
+            "specializationsCount": {
+                "50": 16
+            }
+        },
+        {
+            "id": 340,
+            "name": "Primera visita Psicolog\u00eda",
+            "doctorsCount": 2,
+            "specializationsCount": {
+                "60": 33
+            }
+        },
+        {
+            "id": 350,
+            "name": "Primera visita Traumatolog\u00eda y Cirug\u00eda Ortop\u00e9dica",
+            "doctorsCount": 1,
+            "specializationsCount": {
+                "69": 11
+            }
+        },
+        {
+            "id": 292,
+            "name": "Visita Alergolog\u00eda",
+            "doctorsCount": 1,
+            "specializationsCount": {
+                "2": 20
+            }
+        },
+        {
+            "id": 298,
+            "name": "Visita Cirug\u00eda General y Ap. Digestivo",
+            "doctorsCount": 1,
+            "specializationsCount": {
+                "12": 3
+            }
+        },
+        {
+            "id": 302,
+            "name": "Visita Cirug\u00eda Tor\u00e1cica",
+            "doctorsCount": 1,
+            "specializationsCount": {
+                "16": 8
+            }
+        },
+        {
+            "id": 303,
+            "name": "Visita Dermatolog\u00eda",
+            "doctorsCount": 1,
+            "specializationsCount": {
+                "17": 34
+            }
+        },
+        {
+            "id": 305,
+            "name": "Visita Endocrinolog\u00eda",
+            "doctorsCount": 2,
+            "specializationsCount": {
+                "19": 17
+            }
+        },
+        {
+            "id": 308,
+            "name": "Visita Fisioterapia",
+            "doctorsCount": 2,
+            "specializationsCount": {
+                "23": 39
+            }
+        },
+        {
+            "id": 310,
+            "name": "Visita Ginecolog\u00eda y Obstetricia",
+            "doctorsCount": 1,
+            "specializationsCount": {
+                "25": 6
+            }
+        },
+        {
+            "id": 314,
+            "name": "Visita Logopedia y Logofoniatr\u00eda",
+            "doctorsCount": 4,
+            "specializationsCount": {
+                "29": 182
+            }
+        },
+        {
+            "id": 321,
+            "name": "Visita Medicina General",
+            "doctorsCount": 2,
+            "specializationsCount": {
+                "36": 86,
+                "34": 9
+            }
+        },
+        {
+            "id": 324,
+            "name": "Visita Neumolog\u00eda",
+            "doctorsCount": 1,
+            "specializationsCount": {
+                "44": 9
+            }
+        },
+        {
+            "id": 3879,
+            "name": "Visita Neurolog\u00eda",
+            "doctorsCount": 1,
+            "specializationsCount": {
+                "47": 80
+            }
+        },
+        {
+            "id": 4100,
+            "name": "Visita Oftalmolog\u00eda",
+            "doctorsCount": 3,
+            "specializationsCount": {
+                "52": 6
+            }
+        },
+        {
+            "id": 3885,
+            "name": "Visita Otorrinolaringolog\u00eda",
+            "doctorsCount": 1,
+            "specializationsCount": {
+                "57": 11
+            }
+        },
+        {
+            "id": 3887,
+            "name": "Visita Podolog\u00eda",
+            "doctorsCount": 1,
+            "specializationsCount": {
+                "59": 48
+            }
+        },
+        {
+            "id": 3869,
+            "name": "Visita Psicolog\u00eda",
+            "doctorsCount": 1,
+            "specializationsCount": {
+                "60": 12
+            }
+        },
+        {
+            "id": 3890,
+            "name": "Visita Psiquiatr\u00eda",
+            "doctorsCount": 2,
+            "specializationsCount": {
+                "63": 10
+            }
+        },
+        {
+            "id": 655,
+            "name": "Visitas sucesivas Dermatolog\u00eda",
+            "doctorsCount": 1,
+            "specializationsCount": {
+                "17": 34
+            }
+        },
+        {
+            "id": 682,
+            "name": "Visitas sucesivas Odontolog\u00eda",
+            "doctorsCount": 2,
+            "specializationsCount": {
+                "50": 34
+            }
+        },
+        {
+            "id": 4458,
+            "name": "Consulta con Ecograf\u00eda",
+            "doctorsCount": 1,
+            "specializationsCount": {
+                "69": 43
+            }
+        },
+        {
+            "id": 8216,
+            "name": "Consulta de Ginecolog\u00eda con Citolog\u00eda y Ecograf\u00eda",
+            "doctorsCount": 1,
+            "specializationsCount": {
+                "25": 6
+            }
+        },
+        {
+            "id": 5943,
+            "name": "Consulta de seguimiento",
+            "doctorsCount": 1,
+            "specializationsCount": {
+                "68": 3
+            }
+        },
+        {
+            "id": 3916,
+            "name": "Consulta de traumatolog\u00eda",
+            "doctorsCount": 1,
+            "specializationsCount": {
+                "69": 43
+            }
+        },
+        {
+            "id": 4515,
+            "name": "Curas",
+            "doctorsCount": 1,
+            "specializationsCount": {
+                "21": 39
+            }
+        },
+        {
+            "id": 1830,
+            "name": "Electrocardiograma",
+            "doctorsCount": 1,
+            "specializationsCount": {
+                "21": 39
+            }
+        },
+        {
+            "id": 2436,
+            "name": "Inyectables",
+            "doctorsCount": 1,
+            "specializationsCount": {
+                "21": 39
+            }
+        },
+        {
+            "id": 2460,
+            "name": "L\u00e1ser de CO2",
+            "doctorsCount": 1,
+            "specializationsCount": {
+                "17": 34
+            }
+        },
+        {
+            "id": 2461,
+            "name": "L\u00e1ser dermatol\u00f3gico de rejuvenecimiento",
+            "doctorsCount": 1,
+            "specializationsCount": {
+                "17": 34
+            }
+        },
+        {
+            "id": 2468,
+            "name": "L\u00e1ser para cicatrices de acn\u00e9",
+            "doctorsCount": 1,
+            "specializationsCount": {
+                "17": 34
+            }
+        },
+        {
+            "id": 2505,
+            "name": "Limpieza dental",
+            "doctorsCount": 1,
+            "specializationsCount": {
+                "50": 19
+            }
+        },
+        {
+            "id": 7335,
+            "name": "Medicina del deporte",
+            "doctorsCount": 1,
+            "specializationsCount": {
+                "34": 9
+            }
+        },
+        {
+            "id": 2590,
+            "name": "Mesoterapia",
+            "doctorsCount": 1,
+            "specializationsCount": {
+                "17": 34
+            }
+        },
+        {
+            "id": 6885,
+            "name": "Mesoterapia capilar con dutasteride",
+            "doctorsCount": 1,
+            "specializationsCount": {
+                "17": 34
+            }
+        },
+        {
+            "id": 4474,
+            "name": "Mesoterapia con Plasma Rico en Plaquetas",
+            "doctorsCount": 1,
+            "specializationsCount": {
+                "17": 34
+            }
+        },
+        {
+            "id": 2692,
+            "name": "Ondas de choque",
+            "doctorsCount": 1,
+            "specializationsCount": {
+                "23": 84
+            }
+        },
+        {
+            "id": 5886,
+            "name": "Peeling qu\u00edmico",
+            "doctorsCount": 1,
+            "specializationsCount": {
+                "17": 34
+            }
+        },
+        {
+            "id": 3032,
+            "name": "Quiropodia",
+            "doctorsCount": 3,
+            "specializationsCount": {
+                "59": 172
+            }
+        },
+        {
+            "id": 3444,
+            "name": "Terapia fotodin\u00e1mica ",
+            "doctorsCount": 1,
+            "specializationsCount": {
+                "17": 34
+            }
+        },
+        {
+            "id": 5138,
+            "name": "Toma de la presi\u00f3n arterial",
+            "doctorsCount": 1,
+            "specializationsCount": {
+                "21": 39
+            }
+        },
+        {
+            "id": 7720,
+            "name": "Tratamiento est\u00e9tico a l\u00e1ser para la piel",
+            "doctorsCount": 1,
+            "specializationsCount": {
+                "17": 34
+            }
+        }
+    ],
+    "service_options": [
+        {
+            "id": 1517489,
+            "serviceId": 4458,
+            "doctorId": 163051,
+            "name": "Consulta con Ecograf\u00eda",
+            "description": "ECOGRAFIA",
+            "price": 54,
+            "isPriceFrom": false,
+            "doctorsCount": 1
+        },
+        {
+            "id": 1517499,
+            "serviceId": 8216,
+            "doctorId": 151289,
+            "name": "Consulta de Ginecolog\u00eda con Citolog\u00eda y Ecograf\u00eda",
+            "description": "GINECOLOGIA. CONS+ECO+CITO(PRIVADO)",
+            "price": 120,
+            "isPriceFrom": false,
+            "doctorsCount": 1
+        },
+        {
+            "id": 1517498,
+            "serviceId": 8214,
+            "doctorId": 151289,
+            "name": "Consulta de Ginecolog\u00eda con Ecograf\u00eda",
+            "description": "GINECOLOGIA CONSULTA+ECOGRAFIA(PRIVADO)",
+            "price": 100,
+            "isPriceFrom": false,
+            "doctorsCount": 1
+        },
+        {
+            "id": 1517488,
+            "serviceId": 3916,
+            "doctorId": 163051,
+            "name": "Consulta de traumatolog\u00eda",
+            "description": "TRAUMATOLOGIA CONSULTA(PRIVADO)",
+            "price": 100,
+            "isPriceFrom": false,
+            "doctorsCount": 1
+        },
+        {
+            "id": 1517503,
+            "serviceId": 4515,
+            "doctorId": 167208,
+            "name": "Curas",
+            "description": "CURA PEQUE\u00d1A(PRIVADO)",
+            "price": 8,
+            "isPriceFrom": false,
+            "doctorsCount": 1
+        },
+        {
+            "id": 1517505,
+            "serviceId": 4515,
+            "doctorId": 167208,
+            "name": "Curas",
+            "description": "CURA GRANDE",
+            "price": 18,
+            "isPriceFrom": false,
+            "doctorsCount": 1
+        },
+        {
+            "id": 1517507,
+            "serviceId": 1830,
+            "doctorId": 167208,
+            "name": "Electrocardiograma",
+            "description": "ELECTROCARDIOGRAMA",
+            "price": 8,
+            "isPriceFrom": false,
+            "doctorsCount": 1
+        },
+        {
+            "id": 1517502,
+            "serviceId": 2436,
+            "doctorId": 167208,
+            "name": "Inyectables",
+            "description": "INYECTABLE",
+            "price": 6,
+            "isPriceFrom": false,
+            "doctorsCount": 1
+        },
+        {
+            "id": 1929738,
+            "serviceId": 2460,
+            "doctorId": 161548,
+            "name": "L\u00e1ser de CO2",
+            "description": "Los honorarios se establecen en funci\u00f3n del n\u00famero de lesiones y tiempo estimado de tratamiento.",
+            "price": 150,
+            "isPriceFrom": false,
+            "doctorsCount": 1
+        },
+        {
+            "id": 1929739,
+            "serviceId": 2461,
+            "doctorId": 161548,
+            "name": "L\u00e1ser dermatol\u00f3gico de rejuvenecimiento",
+            "description": "El tratamiento l\u00e1ser de las arrugas faciales permite mejorar las arrugas, incluyendo las profundas. Tambi\u00e9n est\u00e1 indicado para el tratamiento de las secuelas de acn\u00e9 y para aumentar la calidad de la piel.",
+            "price": 500,
+            "isPriceFrom": true,
+            "doctorsCount": 1
+        },
+        {
+            "id": 1929740,
+            "serviceId": 2468,
+            "doctorId": 161548,
+            "name": "L\u00e1ser para cicatrices de acn\u00e9",
+            "description": "El l\u00e1ser de CO2 est\u00e1 indicado para el tratamiento de las secuelas de acn\u00e9 y para aumentar la calidad de la piel.",
+            "price": 500,
+            "isPriceFrom": false,
+            "doctorsCount": 1
+        },
+        {
+            "id": 1517540,
+            "serviceId": 2505,
+            "doctorId": 167218,
+            "name": "Limpieza dental",
+            "description": "LIMPIEZA DENTAL",
+            "price": 30,
+            "isPriceFrom": false,
+            "doctorsCount": 1
+        },
+        {
+            "id": 1929748,
+            "serviceId": 2590,
+            "doctorId": 161548,
+            "name": "Mesoterapia",
+            "description": "En funci\u00f3n de la medicaci\u00f3n, los honorarios pueden variar.",
+            "price": 120,
+            "isPriceFrom": true,
+            "doctorsCount": 1
+        },
+        {
+            "id": 1929742,
+            "serviceId": 6885,
+            "doctorId": 161548,
+            "name": "Mesoterapia capilar con dutasteride",
+            "description": "",
+            "price": 200,
+            "isPriceFrom": false,
+            "doctorsCount": 1
+        },
+        {
+            "id": 1929743,
+            "serviceId": 4474,
+            "doctorId": 161548,
+            "name": "Mesoterapia con Plasma Rico en Plaquetas",
+            "description": "",
+            "price": 350,
+            "isPriceFrom": false,
+            "doctorsCount": 1
+        },
+        {
+            "id": 1517553,
+            "serviceId": 2692,
+            "doctorId": 167432,
+            "name": "Ondas de choque",
+            "description": "SESION ONDAS DE CHOQUE",
+            "price": 75,
+            "isPriceFrom": false,
+            "doctorsCount": 1
+        },
+        {
+            "id": 1929747,
+            "serviceId": 5886,
+            "doctorId": 161548,
+            "name": "Peeling qu\u00edmico",
+            "description": "",
+            "price": 150,
+            "isPriceFrom": true,
+            "doctorsCount": 1
+        },
+        {
+            "id": 1282421,
+            "serviceId": 4125,
+            "doctorId": 143184,
+            "name": "Primera visita Cardiolog\u00eda",
+            "description": "CONSULTA CON ELECTRO Y ECOCARDIOGRAMA",
+            "price": 180,
+            "isPriceFrom": false,
+            "doctorsCount": 1
+        },
+        {
+            "id": 1932467,
+            "serviceId": 4127,
+            "doctorId": 179023,
+            "name": "Primera visita Cirug\u00eda General y Ap. Digestivo",
+            "description": "C. GENERAL Y AP. DIGESTIVO. Consulta",
+            "price": 100,
+            "isPriceFrom": false,
+            "doctorsCount": 1
+        },
+        {
+            "id": 1547642,
+            "serviceId": 4131,
+            "doctorId": 161548,
+            "name": "Primera visita Dermatolog\u00eda",
+            "description": "",
+            "price": 100,
+            "isPriceFrom": false,
+            "doctorsCount": 1
+        },
+        {
+            "id": 2313018,
+            "serviceId": 329,
+            "doctorId": 202171,
+            "name": "Primera visita Nutrici\u00f3n y Diet\u00e9tica",
+            "description": "PRIMERA CONSULTA",
+            "price": 70,
+            "isPriceFrom": false,
+            "doctorsCount": 1
+        },
+        {
+            "id": 2100916,
+            "serviceId": 330,
+            "doctorId": 185518,
+            "name": "Primera visita Odontolog\u00eda",
+            "description": "1\u00ba VISITA",
+            "price": null,
+            "isPriceFrom": false,
+            "doctorsCount": 1
+        },
+        {
+            "id": 2344745,
+            "serviceId": 330,
+            "doctorId": 203860,
+            "name": "Primera visita Odontolog\u00eda",
+            "description": "1\u00ba VISITA",
+            "price": 6,
+            "isPriceFrom": false,
+            "doctorsCount": 1
+        },
+        {
+            "id": 1517535,
+            "serviceId": 330,
+            "doctorId": 167218,
+            "name": "Primera visita Odontolog\u00eda",
+            "description": "1\u00ba VISITA",
+            "price": null,
+            "isPriceFrom": false,
+            "doctorsCount": 1
+        },
+        {
+            "id": 1770353,
+            "serviceId": 330,
+            "doctorId": 173528,
+            "name": "Primera visita Odontolog\u00eda",
+            "description": "1\u00aa CONSULTA",
+            "price": null,
+            "isPriceFrom": false,
+            "doctorsCount": 1
+        },
+        {
+            "id": 1756286,
+            "serviceId": 4986,
+            "doctorId": 173088,
+            "name": "Primera Visita Ortodoncia",
+            "description": "1\u00ba VISITA",
+            "price": null,
+            "isPriceFrom": false,
+            "doctorsCount": 1
+        },
+        {
+            "id": 522532,
+            "serviceId": 340,
+            "doctorId": 17328,
+            "name": "Primera visita Psicolog\u00eda",
+            "description": "PSICOLOG\u00cdA. SESION(PRIVADO)",
+            "price": 60,
+            "isPriceFrom": false,
+            "doctorsCount": 1
+        },
+        {
+            "id": 1522722,
+            "serviceId": 340,
+            "doctorId": 93540,
+            "name": "Primera visita Psicolog\u00eda",
+            "description": "PSICOLOG\u00cdA. SESION(PRIVADO)",
+            "price": 60,
+            "isPriceFrom": false,
+            "doctorsCount": 1
+        },
+        {
+            "id": 2274172,
+            "serviceId": 350,
+            "doctorId": 197664,
+            "name": "Primera visita Traumatolog\u00eda y Cirug\u00eda Ortop\u00e9dica",
+            "description": "TRAUMATOLOGIA CONSULTA (PRIVADO)",
+            "price": 100,
+            "isPriceFrom": false,
+            "doctorsCount": 1
+        },
+        {
+            "id": 1517543,
+            "serviceId": 3032,
+            "doctorId": 166572,
+            "name": "Quiropodia",
+            "description": "QUIROPODIA",
+            "price": 28,
+            "isPriceFrom": false,
+            "doctorsCount": 1
+        },
+        {
+            "id": 1517542,
+            "serviceId": 3032,
+            "doctorId": 167394,
+            "name": "Quiropodia",
+            "description": "QUIROPODIA",
+            "price": 28,
+            "isPriceFrom": false,
+            "doctorsCount": 1
+        },
+        {
+            "id": 1517546,
+            "serviceId": 3032,
+            "doctorId": 167393,
+            "name": "Quiropodia",
+            "description": "QUIROPODIA",
+            "price": 28,
+            "isPriceFrom": false,
+            "doctorsCount": 1
+        },
+        {
+            "id": 1929744,
+            "serviceId": 3444,
+            "doctorId": 161548,
+            "name": "Terapia fotodin\u00e1mica ",
+            "description": "El paciente acudir\u00e1 a primera hora, se aplicar\u00e1 el fotosensibilizante en la zona a tratar y luego debe volver a las 2 \u00f3 3 horas en funci\u00f3n del problema que presenta para que se le aplique luz roja durante unos 10 minutos.",
+            "price": 150,
+            "isPriceFrom": false,
+            "doctorsCount": 1
+        },
+        {
+            "id": 1517506,
+            "serviceId": 5138,
+            "doctorId": 167208,
+            "name": "Toma de la presi\u00f3n arterial",
+            "description": "TOMA DE TENSION",
+            "price": 2.26,
+            "isPriceFrom": true,
+            "doctorsCount": 1
+        },
+        {
+            "id": 1929741,
+            "serviceId": 7720,
+            "doctorId": 161548,
+            "name": "Tratamiento est\u00e9tico a l\u00e1ser para la piel",
+            "description": "Los honorarios se establecen en funci\u00f3n del n\u00famero de lesiones y tiempo estimado de tratamiento.",
+            "price": 150,
+            "isPriceFrom": false,
+            "doctorsCount": 1
+        },
+        {
+            "id": 1517437,
+            "serviceId": 292,
+            "doctorId": 79083,
+            "name": "Visita Alergolog\u00eda",
+            "description": "ALERGOLOGIA. Consulta(PRIVADO)",
+            "price": 60,
+            "isPriceFrom": false,
+            "doctorsCount": 1
+        },
+        {
+            "id": 1936248,
+            "serviceId": 298,
+            "doctorId": 73560,
+            "name": "Visita Cirug\u00eda General y Ap. Digestivo",
+            "description": "C. GENERAL Y AP. DIGESTIVO. Consulta",
+            "price": 100,
+            "isPriceFrom": false,
+            "doctorsCount": 1
+        },
+        {
+            "id": 1507509,
+            "serviceId": 302,
+            "doctorId": 100823,
+            "name": "Visita Cirug\u00eda Tor\u00e1cica",
+            "description": "C. TORACICA. Consulta",
+            "price": 100,
+            "isPriceFrom": false,
+            "doctorsCount": 1
+        },
+        {
+            "id": 2314921,
+            "serviceId": 5943,
+            "doctorId": 202171,
+            "name": "Visita de seguimiento nutrici\u00f3n",
+            "description": "CONSULTA SEGUIMIENTO",
+            "price": 50,
+            "isPriceFrom": false,
+            "doctorsCount": 1
+        },
+        {
+            "id": 1547211,
+            "serviceId": 303,
+            "doctorId": 161548,
+            "name": "Visita Dermatolog\u00eda",
+            "description": "",
+            "price": 100,
+            "isPriceFrom": false,
+            "doctorsCount": 1
+        },
+        {
+            "id": 2011224,
+            "serviceId": 305,
+            "doctorId": 47501,
+            "name": "Visita Endocrinolog\u00eda",
+            "description": "ENDOCRINOLOGIA Consulta(PRIVADO) DRA. BEATRIZ FERNANDEZ",
+            "price": 120,
+            "isPriceFrom": false,
+            "doctorsCount": 1
+        },
+        {
+            "id": 1517501,
+            "serviceId": 305,
+            "doctorId": 167207,
+            "name": "Visita Endocrinolog\u00eda",
+            "description": "ENDOCRINOLOGIA Consulta(PRIVADO) DR. SERGIO VALDES",
+            "price": 70,
+            "isPriceFrom": false,
+            "doctorsCount": 1
+        },
+        {
+            "id": 1517459,
+            "serviceId": 308,
+            "doctorId": 167434,
+            "name": "Visita Fisioterapia",
+            "description": "FISIOTERAPEUTA Sesion(PRIVADO)",
+            "price": 40,
+            "isPriceFrom": false,
+            "doctorsCount": 1
+        },
+        {
+            "id": 1517460,
+            "serviceId": 308,
+            "doctorId": 144941,
+            "name": "Visita Fisioterapia",
+            "description": "FISIOTERAPEUTA Sesion(PRIVADO)",
+            "price": 40,
+            "isPriceFrom": false,
+            "doctorsCount": 1
+        },
+        {
+            "id": 1507872,
+            "serviceId": 310,
+            "doctorId": 151289,
+            "name": "Visita Ginecolog\u00eda y Obstetricia",
+            "description": "GINECOLOGIA. CONSULTA(PRIVADO)",
+            "price": 60,
+            "isPriceFrom": false,
+            "doctorsCount": 1
+        },
+        {
+            "id": 2100913,
+            "serviceId": 314,
+            "doctorId": 183023,
+            "name": "Visita Logopedia y Logofoniatr\u00eda",
+            "description": "LOGOPEDIA CONSULTA",
+            "price": 30,
+            "isPriceFrom": false,
+            "doctorsCount": 1
+        },
+        {
+            "id": 1517508,
+            "serviceId": 314,
+            "doctorId": 167213,
+            "name": "Visita Logopedia y Logofoniatr\u00eda",
+            "description": "LOGOPEDIA SESION",
+            "price": 30,
+            "isPriceFrom": false,
+            "doctorsCount": 1
+        },
+        {
+            "id": 1517509,
+            "serviceId": 314,
+            "doctorId": 167210,
+            "name": "Visita Logopedia y Logofoniatr\u00eda",
+            "description": "LOGOPEDIA SESION",
+            "price": 30,
+            "isPriceFrom": false,
+            "doctorsCount": 1
+        },
+        {
+            "id": 1517510,
+            "serviceId": 314,
+            "doctorId": 167211,
+            "name": "Visita Logopedia y Logofoniatr\u00eda",
+            "description": "LOGOPEDIA SESION ",
+            "price": 30,
+            "isPriceFrom": false,
+            "doctorsCount": 1
+        },
+        {
+            "id": 2173206,
+            "serviceId": 7335,
+            "doctorId": 194648,
+            "name": "Visita Medicina del deporte",
+            "description": "Consulta Medicina del Deporte",
+            "price": 0,
+            "isPriceFrom": false,
+            "doctorsCount": 1
+        },
+        {
+            "id": 2314905,
+            "serviceId": 321,
+            "doctorId": 202070,
+            "name": "Visita Medicina General",
+            "description": "M. GENERAL CONSULTA(PRIVADO)",
+            "price": 40,
+            "isPriceFrom": false,
+            "doctorsCount": 1
+        },
+        {
+            "id": 2314431,
+            "serviceId": 321,
+            "doctorId": 194648,
+            "name": "Visita Medicina General",
+            "description": "M. GENERAL CONSULTA(PRIVADO)",
+            "price": 40,
+            "isPriceFrom": false,
+            "doctorsCount": 1
+        },
+        {
+            "id": 1507534,
+            "serviceId": 324,
+            "doctorId": 47510,
+            "name": "Visita Neumolog\u00eda",
+            "description": "CONSULTA NEUMOLOGIA",
+            "price": 100,
+            "isPriceFrom": false,
+            "doctorsCount": 1
+        },
+        {
+            "id": 1517518,
+            "serviceId": 3879,
+            "doctorId": 165719,
+            "name": "Visita Neurolog\u00eda",
+            "description": "NEUROLOGIA CONSULTA(PRIVADO)",
+            "price": 100,
+            "isPriceFrom": false,
+            "doctorsCount": 1
+        },
+        {
+            "id": 1517551,
+            "serviceId": 4100,
+            "doctorId": 167388,
+            "name": "Visita Oftalmolog\u00eda",
+            "description": "OFTALMOLOGIA CONSULTA(PRIVADO)",
+            "price": 120,
+            "isPriceFrom": false,
+            "doctorsCount": 1
+        },
+        {
+            "id": 1517548,
+            "serviceId": 4100,
+            "doctorId": 146762,
+            "name": "Visita Oftalmolog\u00eda",
+            "description": "OFTALMOLOGIA CONSULTA(PRIVADO)",
+            "price": 120,
+            "isPriceFrom": false,
+            "doctorsCount": 1
+        },
+        {
+            "id": 1517549,
+            "serviceId": 4100,
+            "doctorId": 152886,
+            "name": "Visita Oftalmolog\u00eda",
+            "description": "OFTALMOLOGIA CONSULTA(PRIVADO)",
+            "price": 120,
+            "isPriceFrom": false,
+            "doctorsCount": 1
+        },
+        {
+            "id": 1517497,
+            "serviceId": 3885,
+            "doctorId": 118127,
+            "name": "Visita Otorrinolaringolog\u00eda",
+            "description": "OTORRINOLARINGOLOGIA CONSULTA(PRIVADO)",
+            "price": 100,
+            "isPriceFrom": false,
+            "doctorsCount": 1
+        },
+        {
+            "id": 2173433,
+            "serviceId": 3887,
+            "doctorId": 191347,
+            "name": "Visita podolog\u00eda",
+            "description": "PODOLOGIA",
+            "price": 28,
+            "isPriceFrom": false,
+            "doctorsCount": 1
+        },
+        {
+            "id": 1669111,
+            "serviceId": 3869,
+            "doctorId": 170942,
+            "name": "Visita Psicolog\u00eda",
+            "description": "PSICOLOG\u00cdA. SESION(PRIVADO)",
+            "price": 60,
+            "isPriceFrom": false,
+            "doctorsCount": 1
+        },
+        {
+            "id": 1517493,
+            "serviceId": 3890,
+            "doctorId": 29759,
+            "name": "Visita Psiquiatr\u00eda",
+            "description": "PSIQUIATRIA CONSULTA",
+            "price": 100,
+            "isPriceFrom": false,
+            "doctorsCount": 1
+        },
+        {
+            "id": 2319040,
+            "serviceId": 3890,
+            "doctorId": 202168,
+            "name": "Visita Psiquiatr\u00eda",
+            "description": "CONSULTA DRA. MARIBEL OSUNA",
+            "price": 120,
+            "isPriceFrom": false,
+            "doctorsCount": 1
+        },
+        {
+            "id": 1547643,
+            "serviceId": 655,
+            "doctorId": 161548,
+            "name": "Visitas sucesivas Dermatolog\u00eda",
+            "description": "",
+            "price": 100,
+            "isPriceFrom": false,
+            "doctorsCount": 1
+        },
+        {
+            "id": 2344747,
+            "serviceId": 682,
+            "doctorId": 203860,
+            "name": "Visitas sucesivas Odontolog\u00eda",
+            "description": "REVISION",
+            "price": 18.03,
+            "isPriceFrom": false,
+            "doctorsCount": 1
+        },
+        {
+            "id": 1770354,
+            "serviceId": 682,
+            "doctorId": 173528,
+            "name": "Visitas sucesivas Odontolog\u00eda",
+            "description": "ODONTOLOGIA. REVISION",
+            "price": 30,
+            "isPriceFrom": false,
+            "doctorsCount": 1
+        }
+    ],
+    "insurances": [],
+    "doctors": [
+        {
+            "id": 202070,
+            "name": "Marta P\u00e9rez Barrag\u00e1n",
+            "rating": 5,
+            "opinionCount": 55,
+            "photo": "https:\/\/pixel-p2.s3.eu-central-1.amazonaws.com\/doctor\/avatar\/f17fc7dc\/f17fc7dc-f53c-4169-8b7d-f1ebbf09ae5b",
+            "prefix": "Dra.",
+            "specializations": [
+                {
+                    "id": 36,
+                    "name": "M\u00e9dica general",
+                    "isInProgress": false
+                }
+            ],
+            "hasNonDoctorSetupEnabled": false
+        },
+        {
+            "id": 167432,
+            "name": "Sam Sabri",
+            "rating": 5,
+            "opinionCount": 98,
+            "photo": "\/\/s3-eu-west-1.amazonaws.com\/doctoralia.es\/doctor\/74e8da\/74e8da6fb8cf3c498535663a3087d6f2",
+            "prefix": null,
+            "specializations": [
+                {
+                    "id": 23,
+                    "name": "Fisioterapeuta",
+                    "isInProgress": false
+                }
+            ],
+            "hasNonDoctorSetupEnabled": false
+        },
+        {
+            "id": 165719,
+            "name": "Antonio Madrid Madrid",
+            "rating": 4,
+            "opinionCount": 232,
+            "photo": "\/\/s3-eu-west-1.amazonaws.com\/doctoralia.es\/doctor\/313ce7\/313ce7d8d98bc68f6b468e28cf80cc2b",
+            "prefix": "Dr.",
+            "specializations": [
+                {
+                    "id": 47,
+                    "name": "Neur\u00f3logo",
+                    "isInProgress": false
+                },
+                {
+                    "id": 48,
+                    "name": "Neur\u00f3logo pedi\u00e1trico",
+                    "isInProgress": false
+                }
+            ],
+            "hasNonDoctorSetupEnabled": false
+        },
+        {
+            "id": 167210,
+            "name": "Carla Sofia Guerra Ortiz",
+            "rating": 5,
+            "opinionCount": 29,
+            "photo": "\/\/s3-eu-west-1.amazonaws.com\/doctoralia.es\/doctor\/93d172\/93d172775260644d6f33c24a393344e5",
+            "prefix": null,
+            "specializations": [
+                {
+                    "id": 29,
+                    "name": "Logopeda",
+                    "isInProgress": false
+                }
+            ],
+            "hasNonDoctorSetupEnabled": false
+        },
+        {
+            "id": 161548,
+            "name": "Alberto Andamoyo Casta\u00f1eda",
+            "rating": 5,
+            "opinionCount": 173,
+            "photo": "\/\/s3-eu-west-1.amazonaws.com\/doctoralia.es\/doctor\/240e3d\/240e3dd547cfd702f36a432efbc0d21a",
+            "prefix": "Dr.",
+            "specializations": [
+                {
+                    "id": 17,
+                    "name": "Dermat\u00f3logo",
+                    "isInProgress": false
+                }
+            ],
+            "hasNonDoctorSetupEnabled": false
+        },
+        {
+            "id": 167393,
+            "name": "Miguel Rosello Rodr\u00edguez",
+            "rating": 5,
+            "opinionCount": 119,
+            "photo": "\/\/s3-eu-west-1.amazonaws.com\/doctoralia.es\/doctor\/bae4a5\/bae4a59477329f74eeff69a6a2507adf",
+            "prefix": null,
+            "specializations": [
+                {
+                    "id": 59,
+                    "name": "Pod\u00f3loga",
+                    "isInProgress": false
+                }
+            ],
+            "hasNonDoctorSetupEnabled": false
+        },
+        {
+            "id": 166572,
+            "name": "Carmen Bonilla Vera",
+            "rating": 5,
+            "opinionCount": 262,
+            "photo": "\/\/s3-eu-west-1.amazonaws.com\/doctoralia.es\/doctor\/97dde7\/97dde708a652e349e1b3299c6fa2656d",
+            "prefix": null,
+            "specializations": [
+                {
+                    "id": 59,
+                    "name": "Pod\u00f3loga",
+                    "isInProgress": false
+                }
+            ],
+            "hasNonDoctorSetupEnabled": false
+        },
+        {
+            "id": 167211,
+            "name": "Francisco Javier Miguel Martin",
+            "rating": 4.5,
+            "opinionCount": 8,
+            "photo": "\/\/s3-eu-west-1.amazonaws.com\/doctoralia.es\/doctor\/746bbd\/746bbd6ff1431b6ca6fa2c9e441f9f49",
+            "prefix": null,
+            "specializations": [
+                {
+                    "id": 29,
+                    "name": "Logopeda",
+                    "isInProgress": false
+                }
+            ],
+            "hasNonDoctorSetupEnabled": false
+        },
+        {
+            "id": 185518,
+            "name": "Margiori Vega Marquina",
+            "rating": 5,
+            "opinionCount": 20,
+            "photo": "\/\/pixel-p2.s3.eu-central-1.amazonaws.com\/doctor\/avatar\/4970c3ef\/4970c3ef-ce7c-4ae9-b618-1cd3e0cd8b69",
+            "prefix": "Dra.",
+            "specializations": [
+                {
+                    "id": 50,
+                    "name": "Dentista",
+                    "isInProgress": false
+                }
+            ],
+            "hasNonDoctorSetupEnabled": true
+        },
+        {
+            "id": 191347,
+            "name": "Coral Casermeiro Garcia",
+            "rating": 5,
+            "opinionCount": 66,
+            "photo": "https:\/\/pixel-p2.s3.eu-central-1.amazonaws.com\/doctor\/avatar\/bdcadb09\/bdcadb09-efe9-4925-b8d3-4cd73b829346",
+            "prefix": null,
+            "specializations": [
+                {
+                    "id": 59,
+                    "name": "Pod\u00f3loga",
+                    "isInProgress": false
+                }
+            ],
+            "hasNonDoctorSetupEnabled": true
+        },
+        {
+            "id": 163051,
+            "name": "L\u00e1zaro Robaina Ruiz",
+            "rating": 4.5,
+            "opinionCount": 206,
+            "photo": "\/\/s3-eu-west-1.amazonaws.com\/doctoralia.es\/doctor\/ff07fa\/ff07fa4bdad738ae56cce9044adfd472",
+            "prefix": "Dr.",
+            "specializations": [
+                {
+                    "id": 69,
+                    "name": "Traumat\u00f3logo",
+                    "isInProgress": false
+                }
+            ],
+            "hasNonDoctorSetupEnabled": false
+        },
+        {
+            "id": 167394,
+            "name": "Raquel Aragon Miguel",
+            "rating": 5,
+            "opinionCount": 253,
+            "photo": "\/\/s3-eu-west-1.amazonaws.com\/doctoralia.es\/doctor\/720f03\/720f036819355b2f1f11832a09b92375",
+            "prefix": null,
+            "specializations": [
+                {
+                    "id": 59,
+                    "name": "Pod\u00f3loga",
+                    "isInProgress": false
+                }
+            ],
+            "hasNonDoctorSetupEnabled": false
+        },
+        {
+            "id": 167208,
+            "name": "\u00c1lvaro Luque Siles",
+            "rating": 5,
+            "opinionCount": 116,
+            "photo": "\/\/s3-eu-west-1.amazonaws.com\/doctoralia.es\/doctor\/a5fef3\/a5fef3bc72cd1cdb1680331ab256ccd8",
+            "prefix": null,
+            "specializations": [
+                {
+                    "id": 21,
+                    "name": "Enfermero",
+                    "isInProgress": false
+                }
+            ],
+            "hasNonDoctorSetupEnabled": false
+        },
+        {
+            "id": 167434,
+            "name": "Yasir Barcelo Mart\u00ednez",
+            "rating": 5,
+            "opinionCount": 7,
+            "photo": "\/\/s3-eu-west-1.amazonaws.com\/doctoralia.es\/doctor\/a84559\/a84559c73413c9716ca88175b108229c",
+            "prefix": null,
+            "specializations": [
+                {
+                    "id": 23,
+                    "name": "Fisioterapeuta",
+                    "isInProgress": false
+                }
+            ],
+            "hasNonDoctorSetupEnabled": false
+        },
+        {
+            "id": 203860,
+            "name": "Elena Ghena",
+            "rating": 5,
+            "opinionCount": 1,
+            "photo": "\/\/pixel-p2.s3.eu-central-1.amazonaws.com\/doctor\/avatar\/2f08a95e\/2f08a95e-e9b4-4354-8732-0caf9e793c51",
+            "prefix": "Dra.",
+            "specializations": [
+                {
+                    "id": 50,
+                    "name": "Dentista",
+                    "isInProgress": false
+                }
+            ],
+            "hasNonDoctorSetupEnabled": false
+        },
+        {
+            "id": 17328,
+            "name": "Alicia Guti\u00e9rrez Mill\u00e1n",
+            "rating": 5,
+            "opinionCount": 192,
+            "photo": "\/\/pixel-p2.s3.eu-central-1.amazonaws.com\/doctor\/avatar\/45e2152f\/45e2152f-8fe2-4531-8a96-ebdcb9a9189b",
+            "prefix": null,
+            "specializations": [
+                {
+                    "id": 60,
+                    "name": "Psic\u00f3logo",
+                    "isInProgress": false
+                }
+            ],
+            "hasNonDoctorSetupEnabled": false
+        },
+        {
+            "id": 183023,
+            "name": "Valeska Andrea Duran Figueroa",
+            "rating": 5,
+            "opinionCount": 31,
+            "photo": "\/\/s3-eu-west-1.amazonaws.com\/doctoralia.es\/doctor\/af3cc0\/af3cc0731078c01aa7788446eb0a1780",
+            "prefix": null,
+            "specializations": [
+                {
+                    "id": 29,
+                    "name": "Logopeda",
+                    "isInProgress": false
+                }
+            ],
+            "hasNonDoctorSetupEnabled": true
+        },
+        {
+            "id": 79083,
+            "name": "Francisco Burgos G\u00f3mez",
+            "rating": 5,
+            "opinionCount": 182,
+            "photo": "\/\/s3-eu-west-1.amazonaws.com\/doctoralia.es\/doctor\/5d361d\/5d361dd3b5bbd129e4ee4c8287570298",
+            "prefix": "Dr.",
+            "specializations": [
+                {
+                    "id": 2,
+                    "name": "Alerg\u00f3logo",
+                    "isInProgress": false
+                }
+            ],
+            "hasNonDoctorSetupEnabled": false
+        },
+        {
+            "id": 167218,
+            "name": "Noelia Gonz\u00e1lez Holgado",
+            "rating": 5,
+            "opinionCount": 73,
+            "photo": "\/\/s3-eu-west-1.amazonaws.com\/doctoralia.es\/doctor\/671fe2\/671fe25817d99a1061cf1fc29f0c9904",
+            "prefix": "Dra.",
+            "specializations": [
+                {
+                    "id": 50,
+                    "name": "Dentista",
+                    "isInProgress": false
+                }
+            ],
+            "hasNonDoctorSetupEnabled": false
+        },
+        {
+            "id": 144941,
+            "name": "Elena Vilches Cruces",
+            "rating": 5,
+            "opinionCount": 67,
+            "photo": "\/\/s3-eu-west-1.amazonaws.com\/doctoralia.es\/doctor\/cb72a7\/cb72a75f0071e51188fd64b12eae863b",
+            "prefix": null,
+            "specializations": [
+                {
+                    "id": 23,
+                    "name": "Fisioterapeuta",
+                    "isInProgress": false
+                }
+            ],
+            "hasNonDoctorSetupEnabled": false
+        },
+        {
+            "id": 167207,
+            "name": "Sergio Valdes Hern\u00e1ndez",
+            "rating": 5,
+            "opinionCount": 106,
+            "photo": "\/\/s3-eu-west-1.amazonaws.com\/doctoralia.es\/doctor\/29f811\/29f811ef9840aee3b1385293d7ba58cd",
+            "prefix": "Dr.",
+            "specializations": [
+                {
+                    "id": 19,
+                    "name": "Endocrino",
+                    "isInProgress": false
+                }
+            ],
+            "hasNonDoctorSetupEnabled": false
+        },
+        {
+            "id": 167213,
+            "name": "Rosa Garc\u00eda Ortega",
+            "rating": 0,
+            "opinionCount": 0,
+            "photo": "\/\/s3-eu-west-1.amazonaws.com\/doctoralia.es\/doctor\/0b3885\/0b3885138ad21f3db22bdf069bdbc805",
+            "prefix": null,
+            "specializations": [
+                {
+                    "id": 29,
+                    "name": "Logopeda",
+                    "isInProgress": false
+                }
+            ],
+            "hasNonDoctorSetupEnabled": false
+        },
+        {
+            "id": 173088,
+            "name": "Pilar Ramos Mu\u00f1oz",
+            "rating": 5,
+            "opinionCount": 6,
+            "photo": "\/\/pixel-p2.s3.eu-central-1.amazonaws.com\/doctor\/avatar\/eead3726\/eead3726-c88d-41cf-b771-17bf6c4d7ef4",
+            "prefix": "Dra.",
+            "specializations": [
+                {
+                    "id": 50,
+                    "name": "Dentista",
+                    "isInProgress": false
+                }
+            ],
+            "hasNonDoctorSetupEnabled": false
+        },
+        {
+            "id": 170942,
+            "name": "Cristina Villalta Soler",
+            "rating": 5,
+            "opinionCount": 36,
+            "photo": "\/\/s3-eu-west-1.amazonaws.com\/doctoralia.es\/doctor\/c458a6\/c458a6661143852b42c56c9db4074dfe",
+            "prefix": null,
+            "specializations": [
+                {
+                    "id": 60,
+                    "name": "Psic\u00f3loga",
+                    "isInProgress": false
+                }
+            ],
+            "hasNonDoctorSetupEnabled": false
+        },
+        {
+            "id": 93540,
+            "name": "Nicol\u00e1s Garc\u00eda Dom\u00ednguez",
+            "rating": 5,
+            "opinionCount": 47,
+            "photo": "\/\/s3-eu-west-1.amazonaws.com\/doctoralia.es\/doctor\/d8ef52\/d8ef52a5ad95c457ef9de5574ab11d53",
+            "prefix": null,
+            "specializations": [
+                {
+                    "id": 60,
+                    "name": "Psic\u00f3logo",
+                    "isInProgress": false
+                }
+            ],
+            "hasNonDoctorSetupEnabled": false
+        },
+        {
+            "id": 118127,
+            "name": "Elena C\u00e1mara Gonz\u00e1lez",
+            "rating": 5,
+            "opinionCount": 162,
+            "photo": "\/\/s3-eu-west-1.amazonaws.com\/doctoralia.es\/doctor\/27917b\/27917b4c431f6d13f2a9e03cbd801b84",
+            "prefix": "Dra.",
+            "specializations": [
+                {
+                    "id": 57,
+                    "name": "Otorrinolaring\u00f3loga",
+                    "isInProgress": false
+                }
+            ],
+            "hasNonDoctorSetupEnabled": false
+        },
+        {
+            "id": 173528,
+            "name": "Mar\u00eda Auxiliadora Mesa Gonz\u00e1lez",
+            "rating": 5,
+            "opinionCount": 29,
+            "photo": "\/\/s3-eu-west-1.amazonaws.com\/doctoralia.es\/doctor\/81c4e4\/81c4e4edc19d35d7729c0fdcaa32d7c0",
+            "prefix": "Dra.",
+            "specializations": [
+                {
+                    "id": 50,
+                    "name": "Dentista",
+                    "isInProgress": false
+                }
+            ],
+            "hasNonDoctorSetupEnabled": false
+        },
+        {
+            "id": 197664,
+            "name": "Carmen Torres D\u00edez",
+            "rating": 5,
+            "opinionCount": 22,
+            "photo": "\/\/pixel-p2.s3.eu-central-1.amazonaws.com\/doctor\/avatar\/15af810c\/15af810c-2fca-4553-8f67-12c24db3ebf1",
+            "prefix": "Dra.",
+            "specializations": [
+                {
+                    "id": 69,
+                    "name": "Traumat\u00f3logo",
+                    "isInProgress": false
+                }
+            ],
+            "hasNonDoctorSetupEnabled": false
+        },
+        {
+            "id": 47510,
+            "name": "Raquel Rodriguez Martinez",
+            "rating": 5,
+            "opinionCount": 98,
+            "photo": "\/\/s3-eu-west-1.amazonaws.com\/doctoralia.es\/doctor\/807fea\/807fea881daefbe48f8ff51dd4dea1af",
+            "prefix": "Dra.",
+            "specializations": [
+                {
+                    "id": 44,
+                    "name": "Neum\u00f3loga",
+                    "isInProgress": false
+                }
+            ],
+            "hasNonDoctorSetupEnabled": false
+        },
+        {
+            "id": 194648,
+            "name": "Cristobal Trillo Fern\u00e1ndez",
+            "rating": 5,
+            "opinionCount": 9,
+            "photo": "\/\/pixel-p2.s3.eu-central-1.amazonaws.com\/doctor\/avatar\/8ecf7a01\/8ecf7a01-eea6-4fe9-b37a-05a3b0a74496",
+            "prefix": "Dr.",
+            "specializations": [
+                {
+                    "id": 34,
+                    "name": "M\u00e9dico de familia",
+                    "isInProgress": false
+                },
+                {
+                    "id": 33,
+                    "name": "M\u00e9dico est\u00e9tico",
+                    "isInProgress": false
+                }
+            ],
+            "hasNonDoctorSetupEnabled": false
+        },
+        {
+            "id": 100823,
+            "name": "Agustin Benitez Domenech",
+            "rating": 5,
+            "opinionCount": 19,
+            "photo": "\/\/s3-eu-west-1.amazonaws.com\/doctoralia.es\/doctor\/950160\/950160b07d4c575c85c3fd40fc69f880",
+            "prefix": "Dr.",
+            "specializations": [
+                {
+                    "id": 16,
+                    "name": "Cirujano tor\u00e1cico",
+                    "isInProgress": false
+                }
+            ],
+            "hasNonDoctorSetupEnabled": false
+        },
+        {
+            "id": 151289,
+            "name": "Marina De Miguel Blanc",
+            "rating": 5,
+            "opinionCount": 73,
+            "photo": "\/\/s3-eu-west-1.amazonaws.com\/doctoralia.es\/doctor\/5400d5\/5400d59d986f16211dfd988b43fb09d8",
+            "prefix": "Dra.",
+            "specializations": [
+                {
+                    "id": 25,
+                    "name": "Ginec\u00f3loga",
+                    "isInProgress": false
+                }
+            ],
+            "hasNonDoctorSetupEnabled": false
+        },
+        {
+            "id": 29759,
+            "name": "Juan Torres Ojeda",
+            "rating": 5,
+            "opinionCount": 107,
+            "photo": "\/\/s3-eu-west-1.amazonaws.com\/doctoralia.es\/doctor\/4a56b2\/4a56b2b39c05be9ec093b4e62752c0ba",
+            "prefix": "Dr.",
+            "specializations": [
+                {
+                    "id": 63,
+                    "name": "Psiquiatra",
+                    "isInProgress": false
+                }
+            ],
+            "hasNonDoctorSetupEnabled": false
+        },
+        {
+            "id": 202168,
+            "name": "Mar\u00eda Isabel Osuna Carmona",
+            "rating": 4.5,
+            "opinionCount": 9,
+            "photo": "https:\/\/pixel-p2.s3.eu-central-1.amazonaws.com\/doctor\/avatar\/3dda6cd7\/3dda6cd7-226f-4506-94e5-f3ef52ea002b",
+            "prefix": "Dra.",
+            "specializations": [
+                {
+                    "id": 63,
+                    "name": "Psiquiatra",
+                    "isInProgress": false
+                }
+            ],
+            "hasNonDoctorSetupEnabled": false
+        },
+        {
+            "id": 167388,
+            "name": "Lourdes Pacheco Rodr\u00edguez",
+            "rating": 5,
+            "opinionCount": 73,
+            "photo": "\/\/s3-eu-west-1.amazonaws.com\/doctoralia.es\/doctor\/0f1433\/0f143397d2fd531af47ce5dfec7b33b8",
+            "prefix": "Dra.",
+            "specializations": [
+                {
+                    "id": 52,
+                    "name": "Oftalm\u00f3loga",
+                    "isInProgress": false
+                }
+            ],
+            "hasNonDoctorSetupEnabled": false
+        },
+        {
+            "id": 179023,
+            "name": "Pilar Guti\u00e9rrez Delgado",
+            "rating": 5,
+            "opinionCount": 29,
+            "photo": "\/\/s3-eu-west-1.amazonaws.com\/doctoralia.es\/doctor\/e6aec4\/e6aec4e559b9917d6beaef637731d3e3",
+            "prefix": "Dra.",
+            "specializations": [
+                {
+                    "id": 12,
+                    "name": "Cirujana general",
+                    "isInProgress": false
+                }
+            ],
+            "hasNonDoctorSetupEnabled": false
+        },
+        {
+            "id": 73560,
+            "name": "Iv\u00e1n Gonz\u00e1lez Poveda",
+            "rating": 5,
+            "opinionCount": 28,
+            "photo": "\/\/s3-eu-west-1.amazonaws.com\/doctoralia.es\/doctor\/71bfa8\/71bfa8e659761eb1594701de8c792e88",
+            "prefix": "Dr.",
+            "specializations": [
+                {
+                    "id": 12,
+                    "name": "Cirujano general",
+                    "isInProgress": false
+                }
+            ],
+            "hasNonDoctorSetupEnabled": false
+        },
+        {
+            "id": 143184,
+            "name": "Germ\u00e1n Merch\u00e1n Ortega",
+            "rating": 5,
+            "opinionCount": 54,
+            "photo": "\/\/s3-eu-west-1.amazonaws.com\/doctoralia.es\/doctor\/fb354b\/fb354befa31fbd32d5403af99a1d8838",
+            "prefix": "Dr.",
+            "specializations": [
+                {
+                    "id": 10,
+                    "name": "Cardi\u00f3logo",
+                    "isInProgress": false
+                }
+            ],
+            "hasNonDoctorSetupEnabled": false
+        },
+        {
+            "id": 202171,
+            "name": "Mar\u00eda Galacho",
+            "rating": 0,
+            "opinionCount": 0,
+            "photo": "https:\/\/pixel-p2.s3.eu-central-1.amazonaws.com\/doctor\/avatar\/a6c141b1\/a6c141b1-3941-4972-8779-ae0cf022cc83",
+            "prefix": null,
+            "specializations": [
+                {
+                    "id": 68,
+                    "name": "Terapeuta complementaria",
+                    "isInProgress": false
+                }
+            ],
+            "hasNonDoctorSetupEnabled": false
+        },
+        {
+            "id": 47501,
+            "name": "Beatriz Fern\u00e1ndez Medina",
+            "rating": 5,
+            "opinionCount": 46,
+            "photo": "\/\/s3-eu-west-1.amazonaws.com\/doctoralia.es\/doctor\/341724\/3417249add1a459573a68209b1d0acc6",
+            "prefix": "Dra.",
+            "specializations": [
+                {
+                    "id": 19,
+                    "name": "Endocrina",
+                    "isInProgress": false
+                }
+            ],
+            "hasNonDoctorSetupEnabled": false
+        },
+        {
+            "id": 146762,
+            "name": "Luis Carlos Garc\u00eda Garc\u00eda",
+            "rating": 5,
+            "opinionCount": 31,
+            "photo": "\/\/pixel-p2.s3.eu-central-1.amazonaws.com\/doctor\/avatar\/129bef29\/129bef29-1051-4d68-9f95-8ffd895f31da",
+            "prefix": "Dr.",
+            "specializations": [
+                {
+                    "id": 52,
+                    "name": "Oftalm\u00f3logo",
+                    "isInProgress": false
+                }
+            ],
+            "hasNonDoctorSetupEnabled": false
+        },
+        {
+            "id": 152886,
+            "name": "Rahul Rachwani Anil",
+            "rating": 5,
+            "opinionCount": 98,
+            "photo": "\/\/s3-eu-west-1.amazonaws.com\/doctoralia.es\/doctor\/cbd790\/cbd790508c9370fb07817c6471862c10",
+            "prefix": "Dr.",
+            "specializations": [
+                {
+                    "id": 52,
+                    "name": "Oftalm\u00f3logo",
+                    "isInProgress": false
+                }
+            ],
+            "hasNonDoctorSetupEnabled": false
+        }
+    ],
+    "insurance_types": []
+}
